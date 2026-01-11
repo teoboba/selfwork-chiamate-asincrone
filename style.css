@@ -1,0 +1,36 @@
+h1 {
+    color: red;
+}
+
+body {
+    background-color: azure;
+}
+
+#contenitore{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    height: 100vh;
+}
+
+input {
+    width: 200px;
+    padding: 5px;
+}
+
+
+
+button{
+    width: 100px;
+    
+    
+}
+
+#displayTempo {
+    font-size: 40px;
+    font-weight: bold;
+    
+}
